@@ -111,6 +111,7 @@ namespace WindowsFormsApplication1
 
         private void timer2_Tick(object sender, EventArgs e)
         {
+            // bu git öğrenmek için bir yorum satırı
             int hrkt = r.Next(10, 20);
             ball.Left -= hrkt;
 
